@@ -188,13 +188,16 @@
 
         <article class="card">
           <h4>Cloud workload scheduling</h4>
-          <p class="card-metric">Latency-sensitive and batch jobs sharing one cluster</p>
+          <p class="card-metric">Latency-sensitive and batch jobs sharing one cluster · team of 3</p>
           <p>
             Built schedulers that co-locate memcached with PARSEC batch workloads. Measured resource interference
             with iBench and PARSEC scalability, then used the results to schedule on a heterogeneous VM cluster
             (static load) and on a single machine (dynamic load).
+            We then evolved our hand-written policy with OpenEvolve and Llama 3.3 70B over 100 iterations, using our own
+            scoring function (makespan, SLO risk, invalid schedules) and system prompts tuned so the LLM would try running
+            jobs in parallel. The evolved policy cut the total runtime by 19% with zero SLO violations.
           </p>
-          <ul class="tags"><li>Google Cloud</li><li>Kubernetes</li><li>Kops</li><li>Python</li></ul>
+          <ul class="tags"><li>Google Cloud</li><li>Kubernetes</li><li>Kops</li><li>Python</li><li>OpenEvolve</li><li>LLMs</li></ul>
         </article>
 
         <article class="card">
